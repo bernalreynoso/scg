@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Oficios de Designación",
+  "description": "Aplicación para analizar, extraer y buscar información de oficios de designación mediante IA y guardarla en una base de datos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
